@@ -24,12 +24,10 @@
 
 #### Projetos
 
-| | |
-|---|---|
-| [**Cooklean**](https://github.com/Creatinado/Cooklean) | Limpador de cookies para Linux e Windows, com limpeza automática |
-| [**snmp-monitor**](https://github.com/Creatinado/snmp-monitor) | Servidor SNMP local com painel web, traps e inventário da rede |
-| [**ane-agent**](https://github.com/Creatinado/ane-agent) | Assistente por voz offline para Windows (Vosk + PySide6) |
-| [**claude-mod-menu**](https://github.com/Creatinado/claude-mod-menu) | Mod menu em Dear ImGui com o tema escuro do Claude |
+- [**Cooklean**](https://github.com/Creatinado/Cooklean) — limpador de cookies para Linux e Windows, com limpeza automática
+- [**snmp-monitor**](https://github.com/Creatinado/snmp-monitor) — servidor SNMP local com painel web, traps e inventário da rede
+- [**ane-agent**](https://github.com/Creatinado/ane-agent) — assistente por voz offline para Windows (Vosk + PySide6)
+- [**claude-mod-menu**](https://github.com/Creatinado/claude-mod-menu) — mod menu em Dear ImGui com o tema escuro do Claude
 
 <br />
 
